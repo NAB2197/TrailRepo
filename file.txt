@@ -1,1 +1,2 @@
 Initial commit to the file
+writing in git and pulling in bash
